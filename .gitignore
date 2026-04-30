@@ -1,0 +1,11 @@
+dataset/mp3s/
+dataset/clips/
+checkpoints/
+*.pt
+*.pth
+*.pkl
+__pycache__/
+*.pyc
+.env
+node_modules/
+.DS_Store
